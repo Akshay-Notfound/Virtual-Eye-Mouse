@@ -1,0 +1,4 @@
+Python Version: 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+MediaPipe File: C:\FINAL YEAR PROJECTS\Virtual Eye Mouse\venv\Lib\site-packages\mediapipe\__init__.py
+MediaPipe Dir: ['Image', 'ImageFormat', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', '__version__', 'tasks']
+mp.solutions NOT found!

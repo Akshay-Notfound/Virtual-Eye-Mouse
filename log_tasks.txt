@@ -1,0 +1,3 @@
+MediaPipe Version: 0.10.31
+Successfully imported mediapipe.tasks.python.vision
+Successfully found FaceLandmarker
